@@ -36,6 +36,7 @@ I build AI agents, voice assistants and full-stack web apps for businesses. Most
 - [AI-Voice-Receptionist](https://github.com/saadrehman04/AI-Voice-Receptionist): Bilingual (Urdu and English) AI phone receptionist that books appointments, with an owner dashboard (13&nbsp;Nov&nbsp;2026)
 - [Arclyn-Studio](https://github.com/saadrehman04/Arclyn-Studio): Website for Arclyn Studio, a full-stack and AI product studio (10&nbsp;Nov&nbsp;2026)
 - [My-Personal-Portfolio-Website](https://github.com/saadrehman04/My-Personal-Portfolio-Website): My portfolio site, built with Next.js, Tailwind CSS and Framer Motion (21&nbsp;Sep&nbsp;2026)
+- [Medical-Clinic-Website](https://github.com/saadrehman04/Medical-Clinic-Website): Medical clinic website with doctor profiles and an appointment form (21&nbsp;Sep&nbsp;2026)
 <!-- recent:end -->
 
 <sub>This list refreshes itself every week with a <a href=".github/workflows/update-readme.yml">GitHub Action</a>.</sub>
