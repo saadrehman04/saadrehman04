@@ -32,11 +32,11 @@ I build AI agents, voice assistants and full-stack web apps for businesses. Most
 ## Recently updated
 
 <!-- recent:start -->
-- [Naqsh-Client-Project](https://github.com/saadrehman04/Naqsh-Client-Project-): Client website for Naqsh, a corporate gifting company in Lahore (21&nbsp;Nov&nbsp;2026)
-- [AI-Voice-Receptionist](https://github.com/saadrehman04/AI-Voice-Receptionist): Bilingual (Urdu and English) AI phone receptionist that books appointments, with an owner dashboard (13&nbsp;Nov&nbsp;2026)
-- [Arclyn-Studio](https://github.com/saadrehman04/Arclyn-Studio): Website for Arclyn Studio, a full-stack and AI product studio (10&nbsp;Nov&nbsp;2026)
-- [My-Personal-Portfolio-Website](https://github.com/saadrehman04/My-Personal-Portfolio-Website): My portfolio site, built with Next.js, Tailwind CSS and Framer Motion (21&nbsp;Sep&nbsp;2026)
-- [Medical-Clinic-Website](https://github.com/saadrehman04/Medical-Clinic-Website): Medical clinic website with doctor profiles and an appointment form (21&nbsp;Sep&nbsp;2026)
+- [Arclyn-Studio](https://github.com/saadrehman04/Arclyn-Studio): Website for Arclyn Studio, a full-stack and AI product studio (25&nbsp;Dec&nbsp;2026)
+- [Opcode-Shooter-Assembly-language](https://github.com/saadrehman04/Opcode-Shooter-Assembly-language): Two-player platform shooter for MS-DOS, written in 16-bit x86 assembly (25&nbsp;Dec&nbsp;2026)
+- [NLP-Based-Question-Answering-System-Using-RoBERTa](https://github.com/saadrehman04/NLP-Based-Question-Answering-System-Using-RoBERTa-): Extractive question answering app using RoBERTa, with a fine-tuning script (25&nbsp;Dec&nbsp;2026)
+- [Restaurant-Management-System-Java](https://github.com/saadrehman04/Restaurant-Management-System-Java-): Desktop restaurant management system with customer and employee dashboards, in JavaFX and MySQL (25&nbsp;Dec&nbsp;2026)
+- [Email-SMS-Spam-Classifier](https://github.com/saadrehman04/Email-SMS-Spam-Classifier): Email and SMS spam classifier with a Streamlit interface (25&nbsp;Dec&nbsp;2026)
 <!-- recent:end -->
 
 <sub>This list refreshes itself every week with a <a href=".github/workflows/update-readme.yml">GitHub Action</a>.</sub>
